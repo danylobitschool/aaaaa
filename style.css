@@ -1,0 +1,97 @@
+body{
+    background-color: rgb(255, 153, 63);
+    margin: 0px;
+}
+
+.logo{
+    height: 10vh;
+}
+.citelabel{
+    color: rgb(17, 17, 79);
+    margin: 0px;
+}
+nav{
+    width: fit-content;
+    height: 10vh;
+    line-height: 55px;
+}
+.container{
+    width: 100%;
+    height: 10vh;
+    background-color: rgba(0, 0, 0, 0.106);
+    border-radius: 10px;
+    display: flex;
+    position: relative;
+}
+nav li{
+    display: inline-block;
+    margin:  0px;
+    text-decoration: none;
+    list-style-type: none;
+    
+    font-size: 20px;
+}
+nav ol{
+    margin: 0px;
+    padding: 0px;
+}
+li a{
+    text-decoration: none;
+    background-color: rgba(0, 0, 139, 0.2);
+    display: inline-block;
+    height: 10vh;
+    border-radius: 10px;
+}
+li a:hover {
+    background-color: rgba(127, 148, 255, 0.556);
+}
+li{
+    margin: 0px;
+}
+#a{
+    display: inline-block;
+    height:10vh ;
+    width: 120px;
+    background-color: rgba(0, 0, 139, 0.2);
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    position: absolute;
+    right:10px;
+    line-height: 55px;
+}
+footer{
+    width: 100%;
+    height: 100px;
+    background-color: rgba(228, 115, 10, 0.573);
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+}
+footer div{
+    width: fit-content;
+    height: 35px;
+    margin-left: auto;
+    margin-right: auto;
+}
+header{
+    margin-bottom: 100px;
+}
+.po{
+    width:70%;
+    height:200px;
+    background-color: rgba(228, 115, 10, 0.575);
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom:50px;
+    padding:20px;
+}
+.po img{
+    width: 350px;
+    
+}
+#aaa{
+    height: 100px;
+    width: 150px;
+    display: block;
+}
